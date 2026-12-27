@@ -1,0 +1,626 @@
+{
+ "checked_at": "2026-12-26T17:58:59.104601Z",
+ "raw_source": "data/raw-extract.csv",
+ "results": [
+  {
+   "indicator": "oilprod",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 607.812,
+   "snapshot": 607.812,
+   "app_rendered": 607.8,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "oilprod",
+   "country": "SAU",
+   "year": 2010,
+   "raw": 9748.2303,
+   "snapshot": 9748.2303,
+   "app_rendered": 9748.2,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "oilprod",
+   "country": "ZAF",
+   "year": 2000,
+   "raw": 199.0,
+   "snapshot": 199.0,
+   "app_rendered": 199.0,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "oilcons",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 828.993,
+   "snapshot": 828.993,
+   "app_rendered": 829.0,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "oilcons",
+   "country": "TUR",
+   "year": 2019,
+   "raw": 987.3156,
+   "snapshot": 987.3156,
+   "app_rendered": 987.3,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "oilcons",
+   "country": "MAR",
+   "year": 2015,
+   "raw": 273.8575,
+   "snapshot": 273.8575,
+   "app_rendered": 273.9,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "crude",
+   "country": "EGY",
+   "year": 1993,
+   "raw": 904.5616,
+   "snapshot": 904.5616,
+   "app_rendered": 904.6,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gasprod",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 40.4255,
+   "snapshot": 40.4255,
+   "app_rendered": 40.43,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gasprod",
+   "country": "JOR",
+   "year": 2020,
+   "raw": 0.1868,
+   "snapshot": 0.1868,
+   "app_rendered": 0.19,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gascons",
+   "country": "SAU",
+   "year": 2024,
+   "raw": 122.9454,
+   "snapshot": 122.9454,
+   "app_rendered": 122.95,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gasimp",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 20.3649,
+   "snapshot": 20.3649,
+   "app_rendered": 20.36,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gasexp",
+   "country": "EGY",
+   "year": 2010,
+   "raw": 15.1601,
+   "snapshot": 15.1601,
+   "app_rendered": 15.16,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "coalprod",
+   "country": "ZAF",
+   "year": 2024,
+   "raw": 235966.335,
+   "snapshot": 235966.335,
+   "app_rendered": 235966.0,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "coalcons",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 4458.3422,
+   "snapshot": 4458.3422,
+   "app_rendered": 4458.0,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "coalres",
+   "country": "ZAF",
+   "year": 2020,
+   "raw": 10905.1528,
+   "snapshot": 10905.1528,
+   "app_rendered": 10905.0,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gen",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 226.1268,
+   "snapshot": 226.1268,
+   "app_rendered": 226.1,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gen",
+   "country": "SAU",
+   "year": 2025,
+   "raw": 467.3106,
+   "snapshot": 467.3106,
+   "app_rendered": 467.3,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "eleccons",
+   "country": "EGY",
+   "year": 2023,
+   "raw": 173.2517,
+   "snapshot": 173.2517,
+   "app_rendered": 173.3,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "cap",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 61.823,
+   "snapshot": 61.823,
+   "app_rendered": 61.82,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gengas",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 175.2484,
+   "snapshot": 175.2484,
+   "app_rendered": 175.2,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "genren",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 28.6628,
+   "snapshot": 28.6628,
+   "app_rendered": 28.7,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gensolar",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 5.815,
+   "snapshot": 5.815,
+   "app_rendered": 5.82,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "genwind",
+   "country": "MAR",
+   "year": 2024,
+   "raw": 9.367,
+   "snapshot": 9.367,
+   "app_rendered": 9.37,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "genhydro",
+   "country": "EGY",
+   "year": 2019,
+   "raw": 13.121,
+   "snapshot": 13.121,
+   "app_rendered": 13.1,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "teprod",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 80.6052,
+   "snapshot": 80.6052,
+   "app_rendered": 80.61,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "tecons",
+   "country": "SAU",
+   "year": 2024,
+   "raw": 299.2335,
+   "snapshot": 299.2335,
+   "app_rendered": 299.23,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "co2",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 241.1806,
+   "snapshot": 241.1806,
+   "app_rendered": 241.18,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "co2",
+   "country": "ZAF",
+   "year": 2020,
+   "raw": 464.4334,
+   "snapshot": 464.4334,
+   "app_rendered": 464.43,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gencoal",
+   "country": "ZAF",
+   "year": 2023,
+   "raw": 187.1149,
+   "snapshot": 187.1149,
+   "app_rendered": 187.1,
+   "verdict": "PASS"
+  },
+  {
+   "indicator": "gascons",
+   "country": "EGY",
+   "year": 2015,
+   "raw": 47.9385,
+   "snapshot": 47.9385,
+   "app_rendered": 47.94,
+   "verdict": "PASS"
+  }
+ ],
+ "passed": 30,
+ "total": 30,
+ "analysis_results": [
+  {
+   "analysis": 58,
+   "figure_index": 2,
+   "figure": "Egypt net gas trade 2025",
+   "printed_label": "\u0627\u0644\u0635\u0627\u0641\u064a 2025",
+   "recomputed": -19.5402,
+   "printed": -19.54,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 58,
+   "figure_index": 1,
+   "figure": "best net gas export year value",
+   "printed_label": "\u0623\u0639\u0644\u0649 \u0635\u0627\u0641\u064a \u062a\u0635\u062f\u064a\u0631",
+   "recomputed": 18.3202,
+   "printed": 18.32,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 59,
+   "figure_index": 1,
+   "figure": "gas import share of consumption 2025",
+   "printed_label": "\u0627\u0644\u0646\u0633\u0628\u0629 2025",
+   "recomputed": 33.668727195173766,
+   "printed": 33.7,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 61,
+   "figure_index": 1,
+   "figure": "oil gap 2025 kb/d",
+   "printed_label": "\u0627\u0644\u0641\u062c\u0648\u0629 2025",
+   "recomputed": 221.18100000000004,
+   "printed": 221.2,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 61,
+   "figure_index": 2,
+   "figure": "oil gap as share of consumption",
+   "printed_label": "\u0627\u0644\u0641\u062c\u0648\u0629 \u0643\u0646\u0633\u0628\u0629 \u0645\u0646 \u0627\u0644\u0627\u0633\u062a\u0647\u0644\u0627\u0643",
+   "recomputed": 26.68068367284163,
+   "printed": 26.7,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 62,
+   "figure_index": 1,
+   "figure": "diesel share 2025",
+   "printed_label": "\u0646\u0635\u064a\u0628 \u0627\u0644\u0633\u0648\u0644\u0627\u0631 2025",
+   "recomputed": 38.32085433773265,
+   "printed": 38.3,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 62,
+   "figure_index": 3,
+   "figure": "residual share 2025",
+   "printed_label": "\u0646\u0635\u064a\u0628 \u0627\u0644\u0645\u0627\u0632\u0648\u062a 2025",
+   "recomputed": 15.944079141802161,
+   "printed": 15.9,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 63,
+   "figure_index": 1,
+   "figure": "mean absolute gas residual",
+   "printed_label": "\u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0641\u0631\u0642 \u0627\u0644\u0645\u0637\u0644\u0642",
+   "recomputed": 0.23487999999999967,
+   "printed": 0.235,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 64,
+   "figure_index": 0,
+   "figure": "largest net gas exporter",
+   "printed_label": "\u0623\u0643\u0628\u0631 \u0645\u0635\u062f\u0651\u0631 \u0635\u0627\u0641\u064d",
+   "recomputed": 45.5638,
+   "printed": 45.56,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 65,
+   "figure_index": 0,
+   "figure": "implied oil factor toe per barrel",
+   "printed_label": "\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u0646\u0641\u0637",
+   "recomputed": 0.05109283190569763,
+   "printed": 0.0511,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 65,
+   "figure_index": 2,
+   "figure": "oil gap in MTOE",
+   "printed_label": "\u0641\u062c\u0648\u0629 \u0627\u0644\u0646\u0641\u0637",
+   "recomputed": 11.30076365373411,
+   "printed": 11.3,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 65,
+   "figure_index": 3,
+   "figure": "imported gas gap in MTOE",
+   "printed_label": "\u0641\u062c\u0648\u0629 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u0633\u062a\u0648\u0631\u062f",
+   "recomputed": 18.206412175359294,
+   "printed": 18.2,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 66,
+   "figure_index": 1,
+   "figure": "carbon intensity of energy 2024",
+   "printed_label": "\u0627\u0644\u0643\u062b\u0627\u0641\u0629 2024",
+   "recomputed": 2.3184886069175823,
+   "printed": 2.318,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 67,
+   "figure_index": 3,
+   "figure": "Egypt kg CO2 per kWh 2025",
+   "printed_label": "\u0645\u0635\u0631",
+   "recomputed": 1.0600483037643094,
+   "printed": 1.06,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 68,
+   "figure_index": 1,
+   "figure": "generation minus consumption 2025",
+   "printed_label": "\u0627\u0644\u0641\u0627\u0642\u062f 2025",
+   "recomputed": 47.0369,
+   "printed": 47.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 69,
+   "figure_index": 1,
+   "figure": "capacity factor 2025",
+   "printed_label": "\u0639\u0627\u0645\u0644 \u0627\u0644\u0642\u062f\u0631\u0629 2025",
+   "recomputed": 40.98860807519816,
+   "printed": 41.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 70,
+   "figure_index": 0,
+   "figure": "Egypt energy self-sufficiency 2024",
+   "printed_label": "\u0645\u0635\u0631",
+   "recomputed": 73.8573015052723,
+   "printed": 73.9,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 71,
+   "figure_index": 1,
+   "figure": "electricity share of energy 2024",
+   "printed_label": "\u0645\u0635\u0631 2024",
+   "recomputed": 14.297647797749965,
+   "printed": 14.3,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 72,
+   "figure_index": 0,
+   "figure": "T\u00fcrkiye renewable share 2025",
+   "printed_label": "\u062a\u0631\u0643\u064a\u0627 2025",
+   "recomputed": 43.478919446736846,
+   "printed": 43.5,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 73,
+   "figure_index": 0,
+   "figure": "correlation gas share vs import ratio",
+   "printed_label": "\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u0627\u0631\u062a\u0628\u0627\u0637",
+   "recomputed": -0.6227776235428732,
+   "printed": -0.62,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 74,
+   "figure_index": 2,
+   "figure": "gas share of generation 2025",
+   "printed_label": "\u0646\u0635\u064a\u0628 \u0627\u0644\u063a\u0627\u0632 2025",
+   "recomputed": 77.31775657803652,
+   "printed": 77.3,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 75,
+   "figure_index": 0,
+   "figure": "gas share 2000",
+   "printed_label": "\u063a\u0627\u0632 2000",
+   "recomputed": 72.52261578849158,
+   "printed": 72.5,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 76,
+   "figure_index": 0,
+   "figure": "solar plus wind 2025 TWh",
+   "printed_label": "\u0634\u0645\u0633+\u0631\u064a\u0627\u062d 2025",
+   "recomputed": 13.146999999999998,
+   "printed": 13.1,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 77,
+   "figure_index": 1,
+   "figure": "T\u00fcrkiye coal share 2025",
+   "printed_label": "\u0641\u062d\u0645 2025",
+   "recomputed": 32.81859172678384,
+   "printed": 32.8,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 78,
+   "figure_index": 0,
+   "figure": "South Africa coal share 2025",
+   "printed_label": "\u0646\u0635\u064a\u0628 \u0627\u0644\u0641\u062d\u0645 2025",
+   "recomputed": 85.267459550311,
+   "printed": 85.3,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 79,
+   "figure_index": 3,
+   "figure": "Saudi oil-fired generation 2025",
+   "printed_label": "\u062a\u0648\u0644\u064a\u062f \u0646\u0641\u0637\u064a \u0628\u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
+   "recomputed": 187.7675,
+   "printed": 187.8,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 81,
+   "figure_index": 0,
+   "figure": "largest parts-against-total gap",
+   "printed_label": "\u0623\u0643\u0628\u0631 \u0641\u0631\u0642",
+   "recomputed": 8.732699999999994,
+   "printed": 8.7,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 82,
+   "figure_index": 1,
+   "figure": "top-three CO2 share",
+   "printed_label": "\u0623\u0643\u0628\u0631 \u062b\u0644\u0627\u062b",
+   "recomputed": 70.26283243202242,
+   "printed": 70.3,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 83,
+   "figure_index": 3,
+   "figure": "Egypt carbon per tonne of energy",
+   "printed_label": "\u0645\u0635\u0631",
+   "recomputed": 2.3184886069175823,
+   "printed": 2.32,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 87,
+   "figure_index": 2,
+   "figure": "South African reserve years",
+   "printed_label": "\u0633\u0646\u0648\u0627\u062a \u0625\u0646\u062a\u0627\u062c\u0647\u0627",
+   "recomputed": 46.11036761211216,
+   "printed": 46.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 90,
+   "figure_index": 0,
+   "figure": "country-year gaps in the data",
+   "printed_label": "\u0625\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u062b\u063a\u0631\u0627\u062a",
+   "recomputed": 43,
+   "printed": 43.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 91,
+   "figure_index": 0,
+   "figure": "identical gas production-consumption pairs",
+   "printed_label": "\u0623\u0632\u0648\u0627\u062c \u0645\u062a\u0637\u0627\u0628\u0642\u0629",
+   "recomputed": 256,
+   "printed": 256.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 96,
+   "figure_index": 0,
+   "figure": "imports above consumption, country-years",
+   "printed_label": "\u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f &gt; \u0627\u0644\u0627\u0633\u062a\u0647\u0644\u0627\u0643",
+   "recomputed": 17,
+   "printed": 17.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 98,
+   "figure_index": 3,
+   "figure": "oil gap projected to 2035",
+   "printed_label": "\u0625\u0633\u0642\u0627\u0637 2035",
+   "recomputed": 345.61787256634983,
+   "printed": 345.6,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 100,
+   "figure_index": 2,
+   "figure": "CO2 projected to 2035",
+   "printed_label": "\u0625\u0633\u0642\u0627\u0637 2035",
+   "recomputed": 320.4579258862155,
+   "printed": 320.5,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 101,
+   "figure_index": 3,
+   "figure": "capacity needed in 2035 at 45%",
+   "printed_label": "\u0627\u0644\u0642\u062f\u0631\u0629 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629",
+   "recomputed": 72.92062939311008,
+   "printed": 72.9,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 102,
+   "figure_index": 2,
+   "figure": "South African reserve years (scenario)",
+   "printed_label": "\u0633\u0646\u0648\u0627\u062a \u0627\u0644\u0627\u062d\u062a\u064a\u0627\u0637\u064a",
+   "recomputed": 46.11036761211216,
+   "printed": 46.0,
+   "verdict": "PASS"
+  },
+  {
+   "analysis": 103,
+   "figure_index": 2,
+   "figure": "Egypt gas decline rate",
+   "printed_label": "\u0645\u0639\u062f\u0644 \u0627\u0644\u0646\u0632\u0648\u0644",
+   "recomputed": -7.677453552239899,
+   "printed": -7.7,
+   "verdict": "PASS"
+  }
+ ],
+ "analysis_passed": 38,
+ "analysis_total": 38,
+ "combined_passed": 68,
+ "combined_total": 68
+}
