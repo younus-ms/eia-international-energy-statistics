@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** كيف تغيّر مزيج مصر؟ وأي الوقود نما أسرع من الطلب؟
+**Questions it answers:** How did Egypt's energy mix shift, and which fuel grew faster than demand?
+
 ### تطبيق تحليل ومحاكاة من إحصاءات الطاقة الدولية عند وكالة الطاقة الأمريكية (EIA) — ملف HTML واحد يعمل بدون إنترنت
 
 ---
@@ -161,3 +164,19 @@ One app, one HTML file, opened by double click, offline, no installation. It car
 - Open `EIA-Energy.html` by double click. Any modern browser. No server and no internet.
 - The default language is set at the top of the page and saved in the browser.
 - For the self-test: open the file with `?selftest=1` appended; the report appears on the page and in `window.__SELFTEST__`.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/EIA-Energy.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/EIA-Energy.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
